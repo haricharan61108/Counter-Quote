@@ -30,8 +30,14 @@ namespace CounterQuote.Api.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("DrawingJson")
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("Material")
                         .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<decimal>("QuoteTotal")
                         .HasColumnType("TEXT");
 
                     b.HasKey("Id");

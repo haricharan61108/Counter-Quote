@@ -3,6 +3,8 @@ export interface Job {
   customerName: string;
   material: string;
   createdDate: string;
+  drawingJson: string | null;
+  quoteTotal: number;
 }
 
 export type NewJob = Pick<Job, 'customerName' | 'material'>;

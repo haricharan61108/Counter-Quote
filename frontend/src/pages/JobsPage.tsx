@@ -2,6 +2,7 @@ import { useQuery } from '@tanstack/react-query';
 import { Link } from 'react-router-dom';
 import { getJobs } from '../api';
 
+const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
 export function JobsPage() {
   const { data: jobs, error } = useQuery({ queryKey: ['jobs'], queryFn: getJobs });
 
@@ -12,8 +13,8 @@ export function JobsPage() {
     <>
       <h1>Jobs</h1>
       <table>
-        <thead>
-          <tr><th>#</th><th>Customer</th><th>Material</th></tr>
+      <thead>
+          <tr><th>#</th><th>Customer</th><th>Material</th><th>Quote</th></tr>
         </thead>
         <tbody>
           {jobs.map((job) => (
@@ -21,6 +22,7 @@ export function JobsPage() {
               <td>{job.id}</td>
               <td><Link to={`/jobs/${job.id}`}>{job.customerName}</Link></td>
               <td>{job.material}</td>
+              <td>{job.quoteTotal > 0 ? money.format(job.quoteTotal) : <span className="muted">Not priced</span>}</td>
             </tr>
           ))}
         </tbody>

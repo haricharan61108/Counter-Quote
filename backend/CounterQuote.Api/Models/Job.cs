@@ -12,4 +12,8 @@ public class Job
     public string Material { get; set; } = "";
 
     public DateTime CreatedDate { get; set; }
+
+    public string? DrawingJson { get; set; }
+
+    public decimal QuoteTotal { get; set; }
 }
