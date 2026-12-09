@@ -1,0 +1,1 @@
+{"root":["./src/api.ts","./src/main.tsx","./src/vite-env.d.ts","./src/components/counterdrawing.tsx","./src/components/quotepanel.tsx","./src/pages/jobpage.tsx","./src/pages/jobspage.tsx","./src/pages/newjobpage.tsx","./src/quote/geometry.ts","./src/quote/prices.ts","./src/quote/pricing.ts","./src/quote/quote.test.ts","./src/quote/types.ts","./vite.config.ts"],"version":"5.6.3"}

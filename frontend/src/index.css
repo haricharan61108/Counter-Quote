@@ -17,3 +17,34 @@ th { font-weight: 600; background: #eef1f4; }
 .form input, .form select { font: inherit; padding: 5px 6px; border: 1px solid #c4ccd4; border-radius: 4px; }
 .errors { color: #a61b1b; background: #fdecec; border: 1px solid #f3c2c2; border-radius: 4px; padding: 8px; }
 .muted { color: #66727f; }
+
+main { max-width: 1100px; }
+.page-header { display: flex; justify-content: space-between; align-items: center; }
+.page-header p { margin: 0; }
+.editor { display: grid; grid-template-columns: minmax(0, 3fr) minmax(260px, 2fr); gap: 12px; align-items: start; }
+@media (max-width: 800px) { .editor { grid-template-columns: 1fr; } }
+.toolbar { display: flex; gap: 6px; margin-bottom: 8px; }
+.toggle { font: inherit; padding: 5px 12px; border: 1px solid #c4ccd4; border-radius: 4px; background: #fff; cursor: pointer; }
+.toggle.active { background: #22303d; color: #fff; border-color: #22303d; }
+.drawing { width: 100%; height: auto; display: block; background: #fafbfc; border-radius: 4px; }
+.drawing-edge { cursor: pointer; }
+.drawing-edge-hit { stroke: transparent; stroke-width: 18; }
+.drawing-wall { stroke: #7a7a74; stroke-width: 7; }
+.drawing-exposed { stroke: #d85a30; stroke-width: 3; }
+.drawing-edge:hover .drawing-exposed, .drawing-edge:hover .drawing-wall { stroke: #1d5fa8; }
+.drawing-seam { stroke: #22303d; stroke-width: 1.5; stroke-dasharray: 5 4; }
+.drawing-label { font-size: 12px; fill: #444; text-anchor: middle; pointer-events: none; }
+.drawing-cutout { font-size: 11px; fill: #555; text-anchor: middle; pointer-events: none; }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0 0; }
+.swatch { display: inline-block; width: 22px; margin-left: 8px; }
+.swatch.wall { border-top: 6px solid #7a7a74; }
+.swatch.exposed { border-top: 3px solid #d85a30; }
+.swatch.seam { border-top: 2px dashed #22303d; }
+.sizes input, .options input, .options select { font: inherit; padding: 4px 6px; border: 1px solid #c4ccd4; border-radius: 4px; width: 90px; }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+.options h2 { grid-column: 1 / -1; }
+.options label { display: grid; gap: 4px; }
+.options select { width: 140px; }
+.quote-table td { vertical-align: top; }
+.quote-table .amount { text-align: right; white-space: nowrap; }
+.quote-table tfoot td { font-weight: 600; font-size: 16px; border-bottom: 0; }
